@@ -1,0 +1,456 @@
+[
+  {
+    "id": 1,
+    "name": "Masala Dosa",
+    "price": 80,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?masala-dosa",
+    "category": "Breakfast",
+    "description": "Crispy dosa filled with spiced potato masala served with chutney and sambar."
+  },
+  {
+    "id": 2,
+    "name": "Idli",
+    "price": 40,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?idli",
+    "category": "Breakfast",
+    "description": "Soft steamed rice cakes served with coconut chutney and sambar."
+  },
+  {
+    "id": 3,
+    "name": "Vada",
+    "price": 30,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?vada",
+    "category": "Snacks",
+    "description": "Crispy deep-fried lentil fritters served with chutney."
+  },
+  {
+    "id": 4,
+    "name": "Pongal",
+    "price": 60,
+    "rating": 4.3,
+    "image": "https://source.unsplash.com/400x300/?pongal",
+    "category": "Breakfast",
+    "description": "Comforting rice and lentil dish flavored with ghee, pepper, and cumin."
+  },
+  {
+    "id": 5,
+    "name": "Upma",
+    "price": 50,
+    "rating": 4.2,
+    "image": "https://source.unsplash.com/400x300/?upma",
+    "category": "Breakfast",
+    "description": "Savory semolina dish cooked with vegetables and spices."
+  },
+  {
+    "id": 6,
+    "name": "Appam",
+    "price": 70,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?appam",
+    "category": "Breakfast",
+    "description": "Soft lacy pancakes made from fermented rice batter."
+  },
+  {
+    "id": 7,
+    "name": "Puttu",
+    "price": 60,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?puttu",
+    "category": "Breakfast",
+    "description": "Steamed rice flour and coconut layers served with kadala curry."
+  },
+  {
+    "id": 8,
+    "name": "Kadala Curry",
+    "price": 90,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?chickpea-curry",
+    "category": "Lunch",
+    "description": "Black chickpeas cooked in a spicy coconut gravy."
+  },
+  {
+    "id": 9,
+    "name": "Kerala Sadya",
+    "price": 250,
+    "rating": 4.9,
+    "image": "https://source.unsplash.com/400x300/?sadya",
+    "category": "Lunch",
+    "description": "Traditional vegetarian feast served on banana leaf."
+  },
+  {
+    "id": 10,
+    "name": "Sambar Rice",
+    "price": 90,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?sambar-rice",
+    "category": "Lunch",
+    "description": "Rice mixed with flavorful lentil-based sambar."
+  },
+
+  {
+    "id": 11,
+    "name": "Curd Rice",
+    "price": 70,
+    "rating": 4.3,
+    "image": "https://source.unsplash.com/400x300/?curd-rice",
+    "category": "Lunch",
+    "description": "Rice mixed with yogurt and tempered spices."
+  },
+  {
+    "id": 12,
+    "name": "Lemon Rice",
+    "price": 80,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?lemon-rice",
+    "category": "Lunch",
+    "description": "Tangy rice flavored with lemon juice and spices."
+  },
+  {
+    "id": 13,
+    "name": "Tomato Rice",
+    "price": 85,
+    "rating": 4.3,
+    "image": "https://source.unsplash.com/400x300/?tomato-rice",
+    "category": "Lunch",
+    "description": "Rice cooked with tangy tomato gravy and spices."
+  },
+  {
+    "id": 14,
+    "name": "Fish Curry",
+    "price": 180,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?fish-curry",
+    "category": "Dinner",
+    "description": "Spicy and tangy fish curry cooked in coconut base."
+  },
+  {
+    "id": 15,
+    "name": "Chicken Chettinad",
+    "price": 220,
+    "rating": 4.8,
+    "image": "https://source.unsplash.com/400x300/?chicken-curry",
+    "category": "Dinner",
+    "description": "Spicy chicken curry with Chettinad masala."
+  },
+  {
+    "id": 16,
+    "name": "Parotta",
+    "price": 20,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?parotta",
+    "category": "Dinner",
+    "description": "Flaky layered flatbread popular in Kerala and Tamil Nadu."
+  },
+  {
+    "id": 17,
+    "name": "Beef Fry",
+    "price": 250,
+    "rating": 4.9,
+    "image": "https://source.unsplash.com/400x300/?beef-fry",
+    "category": "Dinner",
+    "description": "Spicy fried beef with coconut slices and curry leaves."
+  },
+  {
+    "id": 18,
+    "name": "Egg Roast",
+    "price": 120,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?egg-roast",
+    "category": "Dinner",
+    "description": "Boiled eggs cooked in spicy onion-tomato gravy."
+  },
+  {
+    "id": 19,
+    "name": "Dosa",
+    "price": 50,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?dosa",
+    "category": "Breakfast",
+    "description": "Crispy fermented crepe made from rice batter."
+  },
+  {
+    "id": 20,
+    "name": "Rava Dosa",
+    "price": 90,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?rava-dosa",
+    "category": "Breakfast",
+    "description": "Thin crispy dosa made with semolina."
+  },
+
+  {
+    "id": 21,
+    "name": "Onion Uttapam",
+    "price": 100,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?uttapam",
+    "category": "Breakfast",
+    "description": "Thick dosa topped with onions and vegetables."
+  },
+  {
+    "id": 22,
+    "name": "Medu Vada",
+    "price": 35,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?medu-vada",
+    "category": "Snacks",
+    "description": "Crispy lentil donut served with chutney."
+  },
+  {
+    "id": 23,
+    "name": "Banana Chips",
+    "price": 60,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?banana-chips",
+    "category": "Snacks",
+    "description": "Crispy fried banana slices."
+  },
+  {
+    "id": 24,
+    "name": "Murukku",
+    "price": 50,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?murukku",
+    "category": "Snacks",
+    "description": "Crunchy spiral-shaped savory snack."
+  },
+  {
+    "id": 25,
+    "name": "Mysore Pak",
+    "price": 120,
+    "rating": 4.8,
+    "image": "https://source.unsplash.com/400x300/?mysore-pak",
+    "category": "Dessert",
+    "description": "Rich sweet made with ghee, sugar, and gram flour."
+  },
+  {
+    "id": 26,
+    "name": "Payasam",
+    "price": 90,
+    "rating": 4.9,
+    "image": "https://source.unsplash.com/400x300/?payasam",
+    "category": "Dessert",
+    "description": "Traditional sweet pudding made with milk and rice."
+  },
+  {
+    "id": 27,
+    "name": "Kesari",
+    "price": 70,
+    "rating": 4.3,
+    "image": "https://source.unsplash.com/400x300/?kesari",
+    "category": "Dessert",
+    "description": "Sweet semolina dish flavored with saffron."
+  },
+  {
+    "id": 28,
+    "name": "Filter Coffee",
+    "price": 30,
+    "rating": 4.9,
+    "image": "https://source.unsplash.com/400x300/?filter-coffee",
+    "category": "Beverages",
+    "description": "Strong South Indian coffee with milk."
+  },
+  {
+    "id": 29,
+    "name": "Buttermilk",
+    "price": 25,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?buttermilk",
+    "category": "Beverages",
+    "description": "Refreshing spiced yogurt drink."
+  },
+  {
+    "id": 30,
+    "name": "Tender Coconut",
+    "price": 40,
+    "rating": 4.8,
+    "image": "https://source.unsplash.com/400x300/?coconut-water",
+    "category": "Beverages",
+    "description": "Natural refreshing coconut water."
+  },
+
+  {
+    "id": 31,
+    "name": "Rasam",
+    "price": 60,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?rasam",
+    "category": "Lunch",
+    "description": "Spicy tangy soup made with tamarind and spices."
+  },
+  {
+    "id": 32,
+    "name": "Avial",
+    "price": 120,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?avial",
+    "category": "Lunch",
+    "description": "Mixed vegetable curry with coconut and yogurt."
+  },
+  {
+    "id": 33,
+    "name": "Thoran",
+    "price": 90,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?thoran",
+    "category": "Lunch",
+    "description": "Dry vegetable stir-fry with coconut."
+  },
+  {
+    "id": 34,
+    "name": "Kootu",
+    "price": 100,
+    "rating": 4.3,
+    "image": "https://source.unsplash.com/400x300/?kootu",
+    "category": "Lunch",
+    "description": "Vegetable and lentil stew."
+  },
+  {
+    "id": 35,
+    "name": "Puliyodarai",
+    "price": 85,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?tamarind-rice",
+    "category": "Lunch",
+    "description": "Tamarind flavored rice."
+  },
+  {
+    "id": 36,
+    "name": "Bisi Bele Bath",
+    "price": 110,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?bisi-bele-bath",
+    "category": "Lunch",
+    "description": "Spicy rice dish with lentils and vegetables."
+  },
+  {
+    "id": 37,
+    "name": "Neer Dosa",
+    "price": 70,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?neer-dosa",
+    "category": "Breakfast",
+    "description": "Soft thin dosa made from rice batter."
+  },
+  {
+    "id": 38,
+    "name": "Set Dosa",
+    "price": 80,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?set-dosa",
+    "category": "Breakfast",
+    "description": "Soft thick dosa served in sets."
+  },
+  {
+    "id": 39,
+    "name": "Chicken 65",
+    "price": 200,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?chicken-65",
+    "category": "Snacks",
+    "description": "Spicy deep-fried chicken dish."
+  },
+  {
+    "id": 40,
+    "name": "Gobi Manchurian",
+    "price": 150,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?gobi-manchurian",
+    "category": "Snacks",
+    "description": "Fried cauliflower in spicy sauce."
+  },
+
+  {
+    "id": 41,
+    "name": "Paneer Butter Masala",
+    "price": 180,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?paneer-curry",
+    "category": "Dinner",
+    "description": "Creamy paneer curry with butter."
+  },
+  {
+    "id": 42,
+    "name": "Vegetable Kurma",
+    "price": 140,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?veg-kurma",
+    "category": "Dinner",
+    "description": "Mixed vegetable curry with coconut gravy."
+  },
+  {
+    "id": 43,
+    "name": "Idiyappam",
+    "price": 60,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?idiyappam",
+    "category": "Breakfast",
+    "description": "String hoppers made from rice flour."
+  },
+  {
+    "id": 44,
+    "name": "Chicken Stew",
+    "price": 190,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?chicken-stew",
+    "category": "Dinner",
+    "description": "Mild coconut milk based chicken curry."
+  },
+  {
+    "id": 45,
+    "name": "Fish Fry",
+    "price": 200,
+    "rating": 4.8,
+    "image": "https://source.unsplash.com/400x300/?fish-fry",
+    "category": "Dinner",
+    "description": "Spicy marinated fish fried to perfection."
+  },
+  {
+    "id": 46,
+    "name": "Prawn Curry",
+    "price": 240,
+    "rating": 4.7,
+    "image": "https://source.unsplash.com/400x300/?prawn-curry",
+    "category": "Dinner",
+    "description": "Delicious prawn curry with coconut gravy."
+  },
+  {
+    "id": 47,
+    "name": "Jackfruit Chips",
+    "price": 80,
+    "rating": 4.6,
+    "image": "https://source.unsplash.com/400x300/?jackfruit-chips",
+    "category": "Snacks",
+    "description": "Crunchy sweet chips made from jackfruit."
+  },
+  {
+    "id": 48,
+    "name": "Halwa",
+    "price": 120,
+    "rating": 4.8,
+    "image": "https://source.unsplash.com/400x300/?halwa",
+    "category": "Dessert",
+    "description": "Traditional sweet made with flour, sugar, and ghee."
+  },
+  {
+    "id": 49,
+    "name": "Lassi",
+    "price": 60,
+    "rating": 4.5,
+    "image": "https://source.unsplash.com/400x300/?lassi",
+    "category": "Beverages",
+    "description": "Sweet yogurt-based drink."
+  },
+  {
+    "id": 50,
+    "name": "Sukku Coffee",
+    "price": 35,
+    "rating": 4.4,
+    "image": "https://source.unsplash.com/400x300/?herbal-tea",
+    "category": "Beverages",
+    "description": "Herbal coffee made with dry ginger and spices."
+  }
+]
